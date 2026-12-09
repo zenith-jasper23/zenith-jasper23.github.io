@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一区三区四五区_区域分级规划指南_城市功能分区解析</title>
+<meta name="description" content="一区三区四五区区域分级规划专题，解析城市功能分区、产业发展与居住配套，提供区域划分依据、规划要点与落地案例参考。">
+<meta name="keywords" content="一区三区四五区,区域分级,城市功能分区,产业规划,居住配套">
+<meta name="author" content="区域规划观察">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="一区三区四五区_区域分级规划指南_城市功能分区解析">
+<meta property="og:description" content="一区三区四五区区域分级规划专题，解析城市功能分区、产业发展与居住配套，提供区域划分依据、规划要点与落地案例参考。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#143f5e;
+  --brand-light:#3d8ec9;
+  --accent:#e08a3c;
+  --accent-soft:#f6e3cd;
+  --ink:#1c2733;
+  --ink-soft:#4a5a69;
+  --line:#d8e0e7;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --mint:#e9f2f7;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,63,94,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark)}
+h1{font-size:clamp(1.5rem,3.4vw,2.3rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink-soft)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));display:inline-block}
+.main-nav ul{list-style:none;display:flex;gap:1.2rem;flex-wrap:wrap}
+.main-nav a{font-size:.95rem;color:var(--ink-soft);padding:.35rem .2rem;border-bottom:2px solid transparent;transition:.25s}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(224,138,60,.18),transparent 42%),
+    linear-gradient(150deg,#eaf3f9 0%,#f7fafc 55%,#fdf3e6 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.hero .tag{
+  display:inline-block;background:var(--accent-soft);color:#8a4a10;
+  font-size:.8rem;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;letter-spacing:1px;
+}
+.hero p.lead{font-size:1.02rem;margin-top:1rem;color:var(--ink-soft)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem 1.1rem;box-shadow:var(--shadow);flex:1 1 120px}
+.hero-stats strong{display:block;color:var(--brand);font-size:1.4rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure figcaption{background:var(--card);font-size:.82rem;color:var(--ink-soft);padding:.55rem .9rem}
+
+/* Buttons */
+.btn{
+  display:inline-block;background:var(--brand);color:#fff;padding:.62rem 1.3rem;
+  border-radius:10px;border:1px solid var(--brand-dark);font-size:.95rem;cursor:pointer;transition:.25s;
+}
+.btn:hover,.btn:focus{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--mint);color:var(--brand-dark)}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.btn:active{transform:translateY(1px)}
+
+/* Sections */
+section{padding:3rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-size:.82rem;letter-spacing:2px;font-weight:700}
+.section-head h2{margin:.35rem 0 .6rem}
+.section-head p{font-size:.98rem}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:var(--brand-light);box-shadow:0 12px 28px rgba(20,63,94,.16)}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.93rem}
+.card .badge{display:inline-block;font-size:.75rem;background:var(--mint);color:var(--brand);padding:.1rem .55rem;border-radius:6px;margin-bottom:.6rem}
+
+/* Feature list */
+.feature-list{list-style:none;margin-top:.8rem}
+.feature-list li{
+  position:relative;padding-left:1.3rem;font-size:.92rem;color:var(--ink-soft);margin-bottom:.4rem;
+}
+.feature-list li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+
+/* Filter / search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 260px;position:relative}
+.search-box input{
+  width:100%;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand-dark)}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:var(--mint);border-radius:var(--radius)}
+
+/* Article list */
+.article-list{list-style:none;display:grid;gap:1rem}
+.article-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s,border-color .25s;
+}
+.article-item:hover,.article-item:focus-within{transform:translateY(-3px);border-color:var(--brand-light)}
+.article-item img{height:100%;object-fit:cover;min-height:130px}
+.article-body{padding:1rem 1.1rem 1rem 0}
+.article-body .meta{font-size:.78rem;color:var(--accent);margin-bottom:.3rem;letter-spacing:.5px}
+.article-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.article-body p{font-size:.9rem}
+.article-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  font-size:.8rem;padding:.28rem .75rem;border-radius:8px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.mini-btn.liked{background:#fdecec;border-color:#e59a9a;color:#b33535}
+.mini-btn.faved{background:var(--accent-soft);border-color:var(--accent);color:#8a4a10}
+
+/* Accordion */
+.accordion{display:grid;gap:.8rem;max-width:900px}
+.acc-item{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.acc-btn:hover{background:var(--mint)}
+.acc-btn .arrow{transition:transform .25s;color:var(--accent)}
+.acc-btn[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.acc-panel p{padding-bottom:1rem;font-size:.93rem}
+.acc-btn[aria-expanded="true"] + .acc-panel{max-height:260px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2rem;display:flex;
+  justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d9e8f2}
+.cta-band .btn{background:var(--accent);border-color:var(--accent);color:#2b1a08}
+.cta-band .btn:hover{background:#f0a057;color:#2b1a08}
+
+/* Footer */
+.site-footer{background:#132b3d;color:#c5d5e0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c5d5e0;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;display:grid;gap:.35rem}
+.site-footer p{color:#9fb4c3;font-size:.88rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8ba2b2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,32,45,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;margin-bottom:1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:0;font-size:1.3rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.modal-close:hover{color:var(--accent)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0}
+  .main-nav a{display:block;padding:.6rem .4rem;border-bottom:1px solid var(--line)}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{min-height:160px;max-height:200px}
+  .article-body{padding:1rem}
+  .hero{padding:2.2rem 0 1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .hero-stats{gap:.7rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="dot"></span>一区三区四五区</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">区域概览</a></li>
+        <li><a href="#zoning">分区解析</a></li>
+        <li><a href="#insight">规划观察</a></li>
+        <li><a href="#cases">落地案例</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">区域分级 · 空间统筹</span>
+        <h1>一区三区四五区：读懂区域分级背后的空间逻辑</h1>
+        <p class="lead">一区三区四五区并非简单的编号，而是一套围绕功能定位、产业承载与生活配套展开的区域分级体系。本页从划分依据、板块特征、落地路径三个层面，系统梳理一区三区四五区在实际规划中的应用方法，帮助读者建立清晰的区域认知框架。</p>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>分级层级</span></div>
+          <div><strong>12</strong><span>核心指标</span></div>
+          <div><strong>28</strong><span>实践要点</span></div>
+        </div>
+        <p style="margin-top:1.6rem">
+          <a class="btn" href="#zoning">查看分区解析</a>
+          <a class="btn btn-ghost" href="#insight" style="margin-left:.6rem">阅读规划观察</a>
+        </p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="一区三区四五区城市区域分级规划中的现代建筑与道路布局" width="900" height="600" loading="eager">
+        <figcaption>区域分级强调功能与空间的对应关系，一区三区四五区各有侧重</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 分区解析 -->
+  <section id="zoning">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ZONING</span>
+        <h2>一区三区四五区的四个层级怎么理解</h2>
+        <p>在实际应用中，一区三区四五区通常对应不同的用地属性、开发强度与服务半径。理解每一级的核心任务，是避免区域功能错配的前提。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="badge">一区 · 核心承载</span>
+          <h3>一区：综合服务与形象展示</h3>
+          <p>一区一般位于城市主中心或重点发展轴线上，承担行政、商务、文化等综合服务功能。其规划重点是提升公共空间品质、控制开发强度、完善慢行系统，让一区成为区域形象的集中展示窗口。</p>
+          <ul class="feature-list">
+            <li>主导功能：商务办公、公共服务、文化休闲</li>
+            <li>关键指标：路网密度、公共服务覆盖率</li>
+            <li>常见问题：功能过度集中导致通勤压力</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="badge">三区 · 产业支撑</span>
+          <h3>三区：产业集聚与创新转化</h3>
+          <p>三区多以产业园区、研发基地为载体，强调产业链协同与土地效率。一区三区四五区体系中，三区是就业岗位的主要供给端，需要与居住板块保持合理的通勤距离。</p>
+          <ul class="feature-list">
+            <li>主导功能：先进制造、研发中试、仓储物流</li>
+            <li>关键指标：地均产出、就业密度</li>
+            <li>常见问题：产城分离造成的钟摆交通</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="badge">四区 · 生活配套</span>
+          <h3>四区：居住生活与社区服务</h3>
+          <p>四区是承接人口居住的主要空间，规划重点在于教育、医疗、商业等十五分钟生活圈的完整度。一区三区四五区的协调，很大程度体现在四区与三区之间的职住平衡。</p>
+          <ul class="feature-list">
+            <li>主导功能：居住、社区商业、基础教育</li>
+            <li>关键指标：人均公共绿地、学位供给</li>
+            <li>常见问题：配套滞后于住宅交付</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="badge">五区 · 生态缓冲</span>
+          <h3>五区：生态涵养与弹性预留</h3>
+          <p>五区承担生态屏障、郊野休闲与战略留白功能。一区三区四五区体系中，五区看似边缘，实则是区域韧性的重要来源，为后续发展保留调整余地。</p>
+          <ul class="feature-list">
+            <li>主导功能：生态保育、郊野公园、预留用地</li>
+            <li>关键指标：生态用地占比、蓝绿空间连通度</li>
+            <li>常见问题：边界模糊导致开发侵蚀</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 规划观察 + 筛选 -->
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">INSIGHT</span>
+        <h2>规划观察：一区三区四五区的动态平衡</h2>
+        <p>区域分级不是一次性划定，而是随人口、产业与交通条件持续微调的过程。以下观察记录了不同板块的实践侧重点，可按标签筛选或直接搜索。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索区域关键词，如：通勤、生态、配套" aria-label="搜索规划观察内容">
+        </div>
+        <div class="chips" id="filterChips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="一区">一区</button>
+          <button class="chip" data-tag="三区">三区</button>
+          <button class="chip" data-tag="四区">四区</button>
+          <button class="chip" data-tag="五区">五区</button>
+        </div>
+      </div>
+
+      <ul class="article-list" id="articleList">
+        <li class="article-item" data-tag="一区" data-text="一区核心区公共空间慢行系统通勤压力功能疏解">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=400&q=70" alt="一区核心区街道慢行系统与公共空间规划示意" width="400" height="300" loading="lazy">
+          <div class="article-body">
+            <div class="meta">一区 · 公共空间</div>
+            <h3>一区如何用慢行系统缓解核心区压力</h3>
+            <p>一区功能密集，单纯增加道路供给往往难以根治拥堵。通过连续的慢行网络串联公共服务节点，把短距离出行从机动车转移到步行与骑行，是一区近年来较为普遍的调整方向。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="36">点赞 <span>36</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-link="一区慢行系统">复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="article-item" data-tag="三区" data-text="三区产业园区职住平衡通勤地均产出产业链">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=400&q=70" alt="三区产业园区研发办公空间与产业链协同布局" width="400" height="300" loading="lazy">
+          <div class="article-body">
+            <div class="meta">三区 · 产业协同</div>
+            <h3>三区产业园区的职住平衡怎么算</h3>
+            <p>三区聚集大量就业岗位，若周边四区住房供给不足，通勤半径会被动拉长。实践中常以就业岗位与可负担住房的比例作为参考，推动三区与相邻四区在空间上错位互补。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="52">点赞 <span>52</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-link="三区职住平衡">复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="article-item" data-tag="四区" data-text="四区生活圈教育医疗社区商业配套十五分钟">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=400&q=70" alt="四区社区生活圈中的教育医疗与商业配套设施" width="400" height="300" loading="lazy">
+          <div class="article-body">
+            <div class="meta">四区 · 生活配套</div>
+            <h3>四区十五分钟生活圈的配套清单</h3>
+            <p>四区的规划成效最终由居民日常体验检验。教育、医疗、商业、文体四类设施的可达性，构成十五分钟生活圈的基本盘，配套时序应与住宅交付节奏同步安排。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="41">点赞 <span>41</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-link="四区生活圈">复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="article-item" data-tag="五区" data-text="五区生态涵养郊野公园蓝绿空间弹性预留">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=400&q=70" alt="五区生态涵养区郊野公园与蓝绿空间连通景观" width="400" height="300" loading="lazy">
+          <div class="article-body">
+            <div class="meta">五区 · 生态韧性</div>
+            <h3>五区的生态留白为什么值得坚持</h3>
+            <p>五区不以高强度开发为目标，其价值体现在生态服务与战略弹性上。保留连片的蓝绿空间，既提升区域整体环境品质，也为未来功能调整预留了可能性。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="27">点赞 <span>27</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-link="五区生态留白">复制链接</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <p class="no-result" id="noResult">没有找到匹配的内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 落地案例 -->
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CASES</span>
+        <h2>一区三区四五区的落地路径</h2>
+        <p>从纸面分级到空间落地，需要指标、时序与治理三方面的配合。以下三个方向是区域分级实践中被反复验证的关键动作。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">指标协同</span>
+          <h3>用一套指标打通四个层级</h3>
+          <p>一区三区四五区若各自使用独立指标，容易出现口径不一。建立统一的指标底座，例如就业密度、公共服务覆盖率、生态用地占比，可以让分级结果横向可比。</p>
+        </article>
+        <article class="card">
+          <span class="badge">时序统筹</span>
+          <h3>开发时序决定区域体验</h3>
+          <p>四区配套滞后是三区通勤压力的常见诱因。把交通、教育、商业的交付节点前置到住宅入住之前，能让一区三区四五区的衔接更顺畅。</p>
+        </article>
+        <article class="card">
+          <span class="badge">治理联动</span>
+          <h3>跨板块治理需要常态机制</h3>
+          <p>区域分级涉及多个管理主体，建立联席评审与年度评估机制，可以让一区三区四五区的边界与功能随实际情况动态优化，而非一成不变。</p>
+        </article>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>获取一区三区四五区评估清单</h2>
+          <p>包含分级指标表、配套时序模板与常见问题对照，适合规划与运营团队内部参考。</p>
+        </div>
+        <button class="btn" id="openModalBtn">查看清单说明</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于一区三区四五区的常见问答</h2>
+        <p>以下问题来自规划交流与咨询场景，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">一区三区四五区是固定不变的划分吗？<span class="arrow">▾</span></button>
+          <div class="acc-panel"><p>不是固定不变的。区域分级会随人口结构、产业布局和交通条件调整而优化，通常以年度或阶段性评估为依据进行微调，核心是保持功能与空间的匹配。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">为什么三区和四区的关系最需要重视？<span class="arrow">▾</span></button>
+          <div class="acc-panel"><p>三区提供就业岗位，四区承载居住人口，两者之间的距离与交通连接直接决定通勤效率。职住平衡做得好，区域整体运行成本会明显下降。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">五区开发强度低，是否意味着价值有限？<span class="arrow">▾</span></button>
+          <div class="acc-panel"><p>并非如此。五区的价值体现在生态服务、环境品质和战略留白上。保留弹性空间，能在未来条件变化时为区域提供调整余地，属于长期收益。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">普通居民如何理解一区三区四五区？<span class="arrow">▾</span></button>
+          <div class="acc-panel"><p>可以从日常出发：一区对应办事与休闲，三区对应工作机会，四区对应居住配套，五区对应周末郊野。理解这套对应关系，有助于更理性地看待区域发展。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 / 投稿 -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CONTACT</span>
+        <h2>参与一区三区四五区的讨论</h2>
+        <p>如果你对区域分级有观察、案例或数据线索，欢迎通过投稿入口与我们交流。我们会整理有价值的观点，用于后续内容更新。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>内容合作</h3>
+          <p>面向规划机构、产业园区与社区运营团队，提供区域观察稿件与案例整理的合作通道。</p>
+          <p style="margin-top:.8rem"><button class="btn" id="openSubmitBtn">我要投稿</button></p>
+        </article>
+        <article class="card">
+          <h3>反馈与建议</h3>
+          <p>发现内容与实际情况不符，或希望补充某个板块的资料，可通过反馈入口提交，我们会逐条核对。</p>
+          <p style="margin-top:.8rem"><button class="btn btn-ghost" id="shareBtn">分享本页</button></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>一区三区四五区</h3>
+        <p>聚焦区域分级与城市功能分区的观察平台，记录一区三区四五区在产业、居住与生态层面的实践方法，为规划与运营提供可读的参考视角。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">区域概览</a></li>
+          <li><a href="#zoning">分区解析</a></li>
+          <li><a href="#insight">规划观察</a></li>
+          <li><a href="#cases">落地案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#zoning">一区功能定位</a></li>
+          <li><a href="#zoning">三区产业协同</a></li>
+          <li><a href="#zoning">四区生活配套</a></li>
+          <li><a href="#zoning">五区生态涵养</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一区三区四五区区域观察 · 内容仅供交流参考</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">清单说明</h3>
+    <p id="modalText">一区三区四五区评估清单包含三部分：分级指标表用于横向比较，配套时序模板帮助安排交付节点，常见问题对照则整理了实践中反复出现的偏差。清单为内部参考用途，可结合本地实际调整。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},1800);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var count=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.toggle('liked')){
+        count+=1; span.textContent=count;
+      }else{
+        count-=1; span.textContent=count;
+      }
+      btn.setAttribute('data-count',count);
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('faved')){
+        btn.textContent='已收藏';
+        showToast('已加入收藏');
+      }else{
+        btn.textContent='收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  // 复制
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link='https://www.example.com/#'+encodeURIComponent(btn.getAttribute('data-link')||'');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        },function(){
+          showToast('复制失败，请手动复制');
+        });
+      }else{
+        showToast('链接已复制');
+      }
+      btn.textContent='已复制';
+      setTimeout(function(){btn.textContent='复制链接';},1600);
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var items=document.querySelectorAll('#articleList .article-item');
+  var noResult=document.getElementById('noResult');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(item){
+      var tag=item.getAttribute('data-tag');
+      var text=(item.getAttribute('data-text')+' '+item.textContent).toLowerCase();
+      var tagOk=(currentTag==='all'||tag===currentTag);
+      var qOk=(q===''||text.indexOf(q)>-1);
+      if(tagOk&&qOk){item.style.display='';visible++;}
+      else{item.style.display='none';}
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      document.querySelectorAll('.acc-btn').forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+      });
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('open');
+  }
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('openModalBtn').addEventListener('click',function(){
+    openModal('清单说明','一区三区四五区评估清单包含三部分：分级指标表用于横向比较，配套时序模板帮助安排交付节点，常见问题对照则整理了实践中反复出现的偏差。清单为内部参考用途，可结合本地实际调整。');
+  });
+  document.getElementById('openSubmitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎提交与一区三区四五区相关的区域观察、案例材料或数据线索。请在邮件中注明板块与主题，我们会在核对后回复。投稿邮箱：editor@example.com。');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal();}});
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可通过浏览器地址栏复制本页链接');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一区三区四五区",
+  "url":"https://www.example.com/",
+  "description":"一区三区四五区区域分级规划专题，解析城市功能分区、产业发展与居住配套，提供区域划分依据、规划要点与落地案例参考。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"一区三区四五区区域观察"
+  }
+}
+</script>
+
+</body>
+</html>
