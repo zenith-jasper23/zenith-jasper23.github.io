@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看的b站大片真人版_高分真人影视推荐_精选片单观看指南</title>
+<meta name="description" content="光幕片单专注整理好看的b站大片真人版，汇集高分真人影视、纪实大片与精选片单，按题材与热度分类，帮你快速找到值得一看的内容。">
+<meta name="keywords" content="好看的b站大片真人版,真人影视推荐,高分片单,纪实大片">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#3a4bd8;
+  --brand-deep:#2a37a6;
+  --brand-soft:#eef0ff;
+  --accent:#ff7a59;
+  --ink:#1c2033;
+  --ink-2:#4a5069;
+  --ink-3:#767c96;
+  --line:#e2e5f2;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(42,55,166,.10);
+  --shadow-hover:0 18px 44px rgba(42,55,166,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:var(--brand-soft);padding:.35rem .85rem;border-radius:999px;margin-bottom:.9rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;letter-spacing:-.01em}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.5}
+p{color:var(--ink-2)}
+.section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.section-head p{margin-top:.9rem}
+.lead{font-size:1.05rem}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,248,253,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;height:70px;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#7b86ff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(58,75,216,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.55rem 1.05rem !important;
+  border-radius:10px;font-weight:600;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-deep) !important;transform:translateY(-1px)}
+.burger{
+  display:none;width:44px;height:44px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* 首屏 */
+.hero{padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-30% -20% auto auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 60% 40%,rgba(58,75,216,.14),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,3.6rem);align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.15rem);
+  line-height:1.2;letter-spacing:-.02em;margin-bottom:1.1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{max-width:540px;margin-bottom:1.8rem;font-size:clamp(.98rem,1.4vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(58,75,216,.3)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 14px 30px rgba(58,75,216,.38)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1.4rem,3vw,2.6rem);flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(1.35rem,2.4vw,1.75rem);color:var(--brand-deep);letter-spacing:-.01em}
+.stat span{font-size:.83rem;color:var(--ink-3)}
+
+.hero-visual{position:relative}
+.hero-card{
+  border-radius:22px;overflow:hidden;background:var(--card);
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{padding:1rem 1.15rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.hero-card .cap strong{font-size:.95rem}
+.badge-heat{
+  font-size:.75rem;font-weight:700;color:var(--accent);
+  background:#fff2ee;padding:.22rem .6rem;border-radius:999px;white-space:nowrap;
+}
+.float-tag{
+  position:absolute;left:-14px;bottom:26px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;
+  display:flex;align-items:center;gap:.55rem;color:var(--ink-2);
+}
+.float-tag .dot{width:9px;height:9px;border-radius:50%;background:#2ecc8f;box-shadow:0 0 0 4px rgba(46,204,143,.18)}
+
+/* 搜索筛选 */
+.toolbar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  margin-top:2.4rem;
+}
+.search-box{display:flex;align-items:center;gap:.6rem;flex:1 1 260px;min-width:220px;
+  background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:.55rem .9rem;
+  transition:border-color .2s,box-shadow .2s;}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(58,75,216,.12)}
+.search-box input{border:none;background:none;flex:1;font-size:.93rem;color:var(--ink);outline:none}
+.search-box svg{flex:none;color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  font-size:.85rem;padding:.42rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{font-size:.85rem;color:var(--ink-3);flex-basis:100%;margin-top:.2rem}
+.filter-note b{color:var(--brand-deep)}
+.empty{
+  display:none;text-align:center;padding:3rem 1rem;color:var(--ink-3);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);margin-top:1.6rem;
+}
+
+/* 卡片网格 */
+.grid{
+  display:grid;gap:1.5rem;margin-top:2rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.piece{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(28,32,51,.05);
+  display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.piece:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d0f5}
+.piece-thumb{position:relative;overflow:hidden}
+.piece-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.piece:hover .piece-thumb img{transform:scale(1.06)}
+.piece-tag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.72rem;font-weight:700;
+  background:rgba(255,255,255,.94);color:var(--brand-deep);
+  padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.piece-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.55rem}
+.piece-body h3{letter-spacing:-.01em}
+.piece-body p{font-size:.88rem;line-height:1.65;flex:1}
+.piece-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-3);padding-top:.2rem}
+.piece-actions{display:flex;gap:.5rem;margin-top:.35rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  font-size:.8rem;padding:.32rem .7rem;border-radius:8px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-3);
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.on{background:var(--brand-soft);border-color:#b9c2ff;color:var(--brand-deep);font-weight:600}
+.icon-btn.on.like{background:#fff2ee;border-color:#ffc9b8;color:#e0552f}
+
+/* 分区内容 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,4vw,3rem);align-items:center}
+.prose p+p{margin-top:1rem}
+.feature-list{display:grid;gap:1rem;margin-top:1.6rem}
+.feature-item{
+  display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);
+  border-radius:13px;padding:1rem 1.1rem;transition:border-color .2s,transform .2s;
+}
+.feature-item:hover{border-color:#c9d0f5;transform:translateX(4px)}
+.feature-ico{
+  width:38px;height:38px;flex:none;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;
+}
+.feature-item h3{font-size:.98rem;margin-bottom:.15rem}
+.feature-item p{font-size:.86rem}
+.figure-card{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.figure-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.95rem 1.1rem;font-size:.85rem;color:var(--ink-3)}
+
+/* 热度榜 */
+.rank-list{display:grid;gap:.75rem;margin-top:2rem}
+.rank-row{
+  display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:13px;
+  padding:.85rem 1.1rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.rank-row:hover{border-color:#c9d0f5;box-shadow:var(--shadow);transform:translateY(-2px)}
+.rank-num{font-weight:800;color:var(--brand);font-size:1rem;width:1.8rem;text-align:center}
+.rank-row:nth-child(-n+3) .rank-num{color:var(--accent)}
+.rank-name{font-size:.93rem;font-weight:600;color:var(--ink)}
+.rank-name small{display:block;font-weight:400;color:var(--ink-3);font-size:.79rem}
+.rank-bar{width:clamp(60px,14vw,140px);height:6px;background:var(--brand-soft);border-radius:99px;overflow:hidden}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),#8b95ff);border-radius:99px}
+.rank-score{font-size:.82rem;color:var(--ink-3);font-variant-numeric:tabular-nums;width:3rem;text-align:right}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:2.4rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--line))}
+.tl-item{position:relative;padding-bottom:1.7rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:13px;height:13px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(58,75,216,.12);
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-item time{font-size:.79rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item h3{font-size:1rem;margin:.2rem 0 .3rem}
+.tl-item p{font-size:.88rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;margin-top:2rem;max-width:880px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:#c9d0f5;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-size:.96rem;font-weight:600;color:var(--ink);
+}
+.faq-q .plus{flex:none;width:22px;height:22px;display:grid;place-items:center;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;transition:transform .25s;font-size:.9rem}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.15rem 1.05rem;font-size:.88rem}
+
+/* 评论 / 分享 */
+.comment-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;margin-top:0;
+}
+.comment-head{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  padding:1.1rem 1.2rem;border-bottom:1px solid var(--line);
+}
+.comment-head h3{margin:0}
+.share-group{display:flex;gap:.5rem;flex-wrap:wrap}
+.composer{padding:1.1rem 1.2rem;border-bottom:1px solid var(--line);display:flex;gap:.8rem;align-items:flex-start}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#8b95ff);color:#fff;font-weight:700;font-size:.85rem;
+}
+.composer .field{flex:1}
+.composer textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;
+  font:inherit;font-size:.9rem;resize:vertical;min-height:62px;color:var(--ink);background:var(--bg);
+  transition:border-color .2s,box-shadow .2s;
+}
+.composer textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(58,75,216,.12);background:#fff}
+.composer-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.55rem;gap:1rem;flex-wrap:wrap}
+.composer-foot small{color:var(--ink-3);font-size:.78rem}
+.btn-sm{
+  padding:.45rem 1rem;border-radius:9px;background:var(--brand);color:#fff;font-size:.85rem;font-weight:600;
+  transition:background .2s,transform .2s;
+}
+.btn-sm:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.btn-sm:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.comment-list{padding:.4rem 0}
+.comment{display:flex;gap:.8rem;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.comment:last-child{border-bottom:none}
+.comment .who{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.comment .who b{font-size:.88rem}
+.comment .who span{font-size:.75rem;color:var(--ink-3)}
+.comment p{font-size:.88rem;margin-top:.15rem}
+.comment .mini{display:flex;gap:.8rem;margin-top:.4rem;font-size:.78rem;color:var(--ink-3)}
+.comment .mini button:hover{color:var(--brand-deep)}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(130deg,#2a37a6,#3a4bd8 55%,#6c78ff);
+  border-radius:24px;padding:clamp(2rem,4vw,3.2rem);color:#fff;
+  display:grid;grid-template-columns:1.4fr auto;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);
+}
+.cta-band h2{color:#fff;margin-bottom:.7rem}
+.cta-band p{color:rgba(255,255,255,.86);max-width:560px;position:relative;z-index:1}
+.btn-light{background:#fff;color:var(--brand-deep);font-weight:700;position:relative;z-index:1}
+.btn-light:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+
+/* 页脚 */
+footer.site{background:#141830;color:#c3c8e0;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.92rem;margin-bottom:.85rem;letter-spacing:.04em}
+.foot-grid li{font-size:.85rem;margin-bottom:.5rem;color:#9aa1c2}
+.foot-grid a:hover{color:#fff}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-brand p{font-size:.85rem;color:#9aa1c2;max-width:320px}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.79rem;color:#7d84a8;
+}
+
+/* Toast / 弹窗 / 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#141830;color:#fff;font-size:.88rem;padding:.72rem 1.2rem;border-radius:10px;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:150;display:none;
+  background:rgba(20,24,48,.55);backdrop-filter:blur(4px);
+  padding:1.2rem;overflow-y:auto;
+}
+.modal.open{display:flex;align-items:center;justify-content:center}
+.modal-inner{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.modal-inner h3{margin-bottom:.6rem}
+.modal-inner p{font-size:.9rem;margin-bottom:1rem}
+.modal-inner form{display:grid;gap:.7rem}
+.modal-inner input,.modal-inner textarea,.modal-inner select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+  font:inherit;font-size:.9rem;background:var(--bg);color:var(--ink);
+}
+.modal-inner input:focus,.modal-inner textarea:focus,.modal-inner select:focus{
+  outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(58,75,216,.12);background:#fff;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:.4rem}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(58,75,216,.4);z-index:90;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:520px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:70px;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.8rem 4%;box-shadow:0 16px 30px rgba(28,32,51,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .nav-cta{text-align:center}
+  .burger{display:flex}
+  .grid{grid-template-columns:1fr}
+  .rank-row{grid-template-columns:auto 1fr auto;gap:.7rem}
+  .rank-bar{display:none}
+  .hero-stats{gap:1.4rem}
+  .float-tag{display:none}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .composer{flex-direction:column}
+  .composer .avatar{display:none}
+}
+@media (max-width:480px){
+  .toolbar{padding:.9rem}
+  .chips{gap:.4rem}
+  .chip{font-size:.8rem;padding:.36rem .8rem}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column}
+  .section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="光幕片单 首页">
+      <span class="logo-mark" aria-hidden="true">光</span>
+      光幕片单
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#picks">精选片单</a>
+      <a href="#why">推荐理由</a>
+      <a href="#rank">热度榜</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk" class="nav-cta">参与讨论</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">真人影像 · 精选整理</span>
+        <h1>好看的b站大片真人版</h1>
+        <p class="lead">光幕片单把站内值得反复观看的真人影像挑出来，按题材、口碑与讨论热度重新排列。无论你偏爱纪实、剧情短片还是现场纪实大片，都能在这份清单里找到下一部想点开的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186</b><span>部真人影像收录</span></div>
+          <div class="stat"><b>9.1</b><span>清单平均评分</span></div>
+          <div class="stat"><b>42万</b><span>累计讨论互动</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70"
+               alt="影院银幕前观众观看真人影像大片的现场氛围" loading="eager" width="900" height="620">
+          <div class="cap">
+            <strong>本周主推 · 城市纪实影像合集</strong>
+            <span class="badge-heat">热度上升</span>
+          </div>
+        </div>
+        <div class="float-tag"><span class="dot" aria-hidden="true"></span>今日新增 12 条真人影像条目</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section class="section" id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">片单区</span>
+        <h2>精选真人影像片单</h2>
+        <p>以下条目围绕真人出演、真人记录与真人现场三类方向整理。可输入关键词搜索，也可按题材标签筛选，结果会即时更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="searchInput">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索片名、题材或关键词，如：纪实" autocomplete="off" aria-describedby="filterNote">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="纪实">纪实</button>
+          <button class="chip" data-tag="剧情">剧情</button>
+          <button class="chip" data-tag="现场">现场</button>
+          <button class="chip" data-tag="人物">人物</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前显示 <b id="resultCount">6</b> 部作品，共收录 6 部精选真人影像。</p>
+      </div>
+
+      <div class="grid" id="pieceGrid">
+        <article class="piece" data-tag="纪实" data-key="城市 纪实 夜行 街拍">
+          <div class="piece-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市夜景霓虹下行走的真人纪实影像画面" loading="lazy" width="700" height="440">
+            <span class="piece-tag">纪实</span>
+          </div>
+          <div class="piece-body">
+            <h3>夜行城市 · 真人纪实合集</h3>
+            <p>记录深夜城市里仍在工作与行走的人，从地铁末班到清晨菜市，用真人视角串起一座城的呼吸节奏。</p>
+            <div class="piece-meta"><span>时长 42 分钟</span><span>评分 9.2</span></div>
+            <div class="piece-actions">
+              <button class="icon-btn like" data-like aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b>0</b></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="piece" data-tag="剧情" data-key="短片 剧情 真人 表演">
+          <div class="piece-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="真人剧情短片拍摄现场演员走位的画面" loading="lazy" width="700" height="440">
+            <span class="piece-tag">剧情</span>
+          </div>
+          <div class="piece-body">
+            <h3>一镜到底 · 真人剧情短片</h3>
+            <p>单镜头完成整段叙事，演员在有限空间里完成情绪转折，适合想感受真人表演张力的观众。</p>
+            <div class="piece-meta"><span>时长 18 分钟</span><span>评分 8.9</span></div>
+            <div class="piece-actions">
+              <button class="icon-btn like" data-like aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b>0</b></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="piece" data-tag="现场" data-key="现场 舞台 演出 真人">
+          <div class="piece-thumb">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="舞台灯光下真人现场演出观众席的画面" loading="lazy" width="700" height="440">
+            <span class="piece-tag">现场</span>
+          </div>
+          <div class="piece-body">
+            <h3>现场回放 · 真人舞台实录</h3>
+            <p>把剧场里的呼吸声与掌声一起收进镜头，真人现场演出的完整记录，比剪辑版更有临场感。</p>
+            <div class="piece-meta"><span>时长 65 分钟</span><span>评分 9.0</span></div>
+            <div class="piece-actions">
+              <button class="icon-btn like" data-like aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b>0</b></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="piece" data-tag="人物" data-key="人物 访谈 真实 故事">
+          <div class="piece-thumb">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70" alt="真人人物访谈场景中制作者交流的画面" loading="lazy" width="700" height="440">
+            <span class="piece-tag">人物</span>
+          </div>
+          <div class="piece-body">
+            <h3>手艺人 · 真人人物志</h3>
+            <p>跟拍三位手艺人一整年，记录他们如何在快节奏时代里守住一门慢手艺，真人真事，克制而有力。</p>
+            <div class="piece-meta"><span>时长 38 分钟</span><span>评分 9.3</span></div>
+            <div class="piece-actions">
+              <button class="icon-btn like" data-like aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b>0</b></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="piece" data-tag="纪实" data-key="自然 纪实 户外 真人">
+          <div class="piece-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="真人在山野徒步拍摄纪实影像的远景" loading="lazy" width="700" height="440">
+            <span class="piece-tag">纪实</span>
+          </div>
+          <div class="piece-body">
+            <h3>山野之间 · 户外真人记录</h3>
+            <p>三人小队徒步穿越山脉，镜头跟着真人脚步一起喘气，把自然纪录与人物状态糅在一段影像里。</p>
+            <div class="piece-meta"><span>时长 51 分钟</span><span>评分 8.8</span></div>
+            <div class="piece-actions">
+              <button class="icon-btn like" data-like aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b>0</b></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="piece" data-tag="剧情" data-key="剧情 青春 真人 校园">
+          <div class="piece-thumb">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="真人在校园场景中拍摄青春剧情影像的画面" loading="lazy" width="700" height="440">
+            <span class="piece-tag">剧情</span>
+          </div>
+          <div class="piece-body">
+            <h3>夏日回声 · 真人青春短剧</h3>
+            <p>毕业前最后一个夏天，几位真人演员用生活化的对白还原成长里那些没说出口的告别与和解。</p>
+            <div class="piece-meta"><span>时长 26 分钟</span><span>评分 8.7</span></div>
+            <div class="piece-actions">
+              <button class="icon-btn like" data-like aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b>0</b></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配的片单条目，换个关键词或切回「全部」看看。</div>
+    </div>
+  </section>
+
+  <!-- 推荐理由 -->
+  <section class="section" id="why" style="background:linear-gradient(180deg,#fff,#f7f8fd)">
+    <div class="wrap split">
+      <div class="prose">
+        <span class="eyebrow">为什么值得看</span>
+        <h2>真人影像的质感，来自真实的呼吸</h2>
+        <p>与大量特效堆叠的画面相比，真人影像更依赖表演、现场与镜头语言。一段好看的真人内容，往往能在开场几十秒内把观众带进具体情境：街角的风声、剧场的灯亮、受访者停顿的那一拍，都是真实发生的细节。</p>
+        <p>光幕片单在整理「好看的b站大片真人版」时，优先看三件事：叙事是否成立、真人状态是否自然、镜头是否尊重被拍摄者。满足这三点，即便预算不高，也常常比华丽包装更耐看。</p>
+        <p>我们也会关注评论区里的真实反馈，把大家反复提到的片段、节奏与配乐整理成观看提示，让第一次点开的人少走弯路。</p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="feature-ico" aria-hidden="true">真</span>
+            <div><h3>真人出演，情绪可追</h3><p>演员与记录对象都是真实的人，情绪推进有迹可循，不需要过度解释。</p></div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-ico" aria-hidden="true">选</span>
+            <div><h3>人工筛选，拒绝混乱</h3><p>按题材与口碑双重维度整理，同一条目只保留较优版本，减少重复刷到。</p></div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-ico" aria-hidden="true">评</span>
+            <div><h3>评分与讨论并列</h3><p>评分只是参考，讨论区的真实观感也一并呈现，方便自行判断。</p></div>
+          </div>
+        </div>
+      </div>
+      <figure class="figure-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院座椅与银幕光线营造出的真人影像观影氛围" loading="lazy" width="900" height="675">
+        <figcaption>真人影像的观影现场：银幕之外，观众的反应也是内容的一部分。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 热度榜 -->
+  <section class="section" id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热度观察</span>
+        <h2>本周真人影像热度榜</h2>
+        <p>热度由播放趋势、收藏增长与讨论量综合计算，仅代表近期关注度，不等同于质量排序。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-row">
+          <span class="rank-num">1</span>
+          <div class="rank-name">手艺人 · 真人人物志<small>人物 · 年度口碑稳居前列</small></div>
+          <div class="rank-bar"><i style="width:96%"></i></div>
+          <span class="rank-score">9.3</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-num">2</span>
+          <div class="rank-name">夜行城市 · 真人纪实合集<small>纪实 · 夜间题材持续升温</small></div>
+          <div class="rank-bar"><i style="width:92%"></i></div>
+          <span class="rank-score">9.2</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-num">3</span>
+          <div class="rank-name">现场回放 · 真人舞台实录<small>现场 · 剧场观众二次回看多</small></div>
+          <div class="rank-bar"><i style="width:88%"></i></div>
+          <span class="rank-score">9.0</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-num">4</span>
+          <div class="rank-name">一镜到底 · 真人剧情短片<small>剧情 · 技术讨论带动热度</small></div>
+          <div class="rank-bar"><i style="width:82%"></i></div>
+          <span class="rank-score">8.9</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-num">5</span>
+          <div class="rank-name">山野之间 · 户外真人记录<small>纪实 · 户外题材受众稳定</small></div>
+          <div class="rank-bar"><i style="width:76%"></i></div>
+          <span class="rank-score">8.8</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-num">6</span>
+          <div class="rank-name">夏日回声 · 真人青春短剧<small>剧情 · 毕业季节点性上扬</small></div>
+          <div class="rank-bar"><i style="width:70%"></i></div>
+          <span class="rank-score">8.7</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="section" id="guide" style="background:linear-gradient(180deg,#f7f8fd,#fff)">
+    <div class="wrap split">
+      <figure class="figure-card">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="笔记本记录片单与观看笔记的真人桌面场景" loading="lazy" width="900" height="675">
+        <figcaption>把想看的记下来，比在信息流里反复滑动更高效。</figcaption>
+      </figure>
+      <div class="prose">
+        <span class="eyebrow">观看指南</span>
+        <h2>怎么挑到真正对味的真人影像</h2>
+        <p>真人影像的数量不少，但质量差异也大。建议先用「题材筛选」缩小范围，再看时长与评分，最后读两三条讨论再决定是否点开，通常能明显提升观看体验。</p>
+        <p>如果只想短时间放松，可以优先选择二十分钟以内的真人短片；若想沉浸，则挑四十分钟以上的纪实合集，一次性看完更容易进入状态。观看环境也重要，真人内容对声音细节依赖较高，戴耳机往往能听到更多现场感。</p>
+        <div class="timeline">
+          <div class="tl-item">
+            <time>第一步</time>
+            <h3>按题材锁定方向</h3>
+            <p>先确定想看纪实、剧情、现场还是人物，避免一次性面对过多选项。</p>
+          </div>
+          <div class="tl-item">
+            <time>第二步</time>
+            <h3>查看时长与评分</h3>
+            <p>时长决定你的观看安排，评分则帮助你快速排除明显不合适的条目。</p>
+          </div>
+          <div class="tl-item">
+            <time>第三步</time>
+            <h3>读讨论再决定</h3>
+            <p>评论区常提到节奏与结尾，是判断是否合口味最直接的参考。</p>
+          </div>
+          <div class="tl-item">
+            <time>第四步</time>
+            <h3>收藏建立自己的片单</h3>
+            <p>点收藏后条目会保留在个人清单里，下次打开不用重新翻找。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于真人影像片单的常见疑问</h2>
+        <p>点击问题展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的条目是怎么选出来的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先按真人出演或真人记录为基本门槛，再看叙事完整度、评价分布与讨论质量，三项都达到要求才会进入精选。收录数量刻意保持克制，避免堆砌。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评分高的就一定适合我吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。评分反映的是整体偏好，题材接受度因人而异。建议结合标签与时长，再读几条讨论，判断节奏是否符合你的观看习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏与点赞有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞偏向即时反馈，表达你对这条真人影像的喜爱；收藏更像书签，用于之后再次回看。两者都可以随时取消。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能推荐适合入门的第一部吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从中等时长、叙事线清晰的条目开始，例如城市纪实合集或人物志，进入门槛较低，也更容易体会真人影像的魅力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的真人影像作品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面底部提供投稿入口，填写作品名称、题材与简介即可。我们会人工查看后决定是否纳入片单，不收取任何费用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 讨论区 -->
+  <section class="section" id="talk" style="background:linear-gradient(180deg,#fff,#f7f8fd)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观众讨论</span>
+        <h2>说说你心里的那部真人影像</h2>
+        <p>留下观感、点名片段，或分享你最近重看的真人作品。精选留言会展示在片单页下方。</p>
+      </div>
+      <div class="comment-card">
+        <div class="comment-head">
+          <h3>全部讨论 · <span id="commentTotal">3</span> 条</h3>
+          <div class="share-group">
+            <button class="icon-btn" id="copyLink" type="button">复制链接</button>
+            <button class="icon-btn" id="shareBtn" type="button">分享提示</button>
+            <button class="icon-btn" id="reportBtn" type="button">反馈问题</button>
+            <button class="icon-btn" id="submitBtn" type="button">作品投稿</button>
+          </div>
+        </div>
+        <div class="composer">
+          <div class="avatar" aria-hidden="true">观</div>
+          <div class="field">
+            <label for="commentInput" class="sr-only" style="position:absolute;left:-9999px">输入你的评论</label>
+            <textarea id="commentInput" placeholder="写下你对真人影像的观感，最多 120 字" maxlength="120"></textarea>
+            <div class="composer-foot">
+              <small>文明发言，友善讨论 · 已输入 <span id="charCount">0</span>/120</small>
+              <button class="btn-sm" id="postComment" type="button">发布讨论</button>
+            </div>
+          </div>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who"><b>林间观看者</b><span>2 小时前</span></div>
+              <p>夜行城市合集后半段的地铁镜头太有感觉了，真人纪实比剧情更打动人。</p>
+              <div class="mini"><button type="button">回复</button><button type="button">点赞 18</button></div>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">阿</div>
+            <div>
+              <div class="who"><b>阿岚</b><span>昨天</span></div>
+              <p>一镜到底那条短片反复看了三次，演员的状态很自然，适合安静的时候看。</p>
+              <div class="mini"><button type="button">回复</button><button type="button">点赞 11</button></div>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="who"><b>陈小满</b><span>3 天前</span></div>
+              <p>按题材筛选真的有用，之前一直没找到想看的类型，现在收藏了四条。</p>
+              <div class="mini"><button type="button">回复</button><button type="button">点赞 7</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把片单带在身边，随时点开一部真人影像</h2>
+          <p>收藏喜欢的条目、订阅更新提醒，下一次想看的时候不用再翻找。所有推荐持续人工整理，保持真实与克制。</p>
+        </div>
+        <a class="btn btn-light" href="#picks">回到片单区</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">光</span>光幕片单</a>
+        <p>专注整理真人影像与精选片单，收录好看的b站大片真人版相关内容，用口碑和讨论帮你更快找到想看的作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#why">推荐理由</a></li>
+          <li><a href="#rank">热度榜</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#picks">真纪实录</a></li>
+          <li><a href="#picks">真人剧情短片</a></li>
+          <li><a href="#picks">现场舞台回放</a></li>
+          <li><a href="#picks">人物纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><button type="button" class="linklike" id="footSubmit">作品投稿</button></li>
+          <li><button type="button" class="linklike" id="footReport">内容反馈</button></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">观众讨论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 光幕片单 · 真人影像精选整理</span>
+      <span>内容为编辑整理与观众讨论汇总，评分与热度仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗 -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner" id="modalInner">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalDesc">内容</p>
+    <div class="modal-actions">
+      <button class="btn-sm" id="modalClose" type="button" style="background:#eef0ff;color:#2a37a6">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"光幕片单",
+  "alternateName":"光幕真人影像片单",
+  "url":"https://example.com/guangmu-picks",
+  "description":"光幕片单专注整理好看的b站大片真人版与高分真人影像片单，按题材与热度分类推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"光幕片单",
+    "description":"真人影像精选整理与观看指南品牌"
+  },
+  "mainEntity":{
+    "@type":"ItemList",
+    "name":"真人影像精选片单",
+    "itemListElement":[
+      {"@type":"ListItem","position":1,"name":"手艺人 · 真人人物志"},
+      {"@type":"ListItem","position":2,"name":"夜行城市 · 真人纪实合集"},
+      {"@type":"ListItem","position":3,"name":"现场回放 · 真人舞台实录"},
+      {"@type":"ListItem","position":4,"name":"一镜到底 · 真人剧情短片"}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var pieces = Array.prototype.slice.call(document.querySelectorAll('#pieceGrid .piece'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    pieces.forEach(function(p){
+      var tagOk = activeTag === 'all' || p.getAttribute('data-tag') === activeTag;
+      var text = (p.getAttribute('data-key') + ' ' + p.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultCount.textContent = shown;
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+    filterNote.innerHTML = '当前显示 <b>' + shown + '</b> 部作品，共收录 ' + pieces.length + ' 部精选真人影像。';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.textContent = on ? '♥' : '♡';
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.textContent = on ? '★' : '☆';
+      btn.childNodes[2] && (btn.childNodes[2].textContent = on ? ' 已收藏' : ' 收藏');
+      showToast(on ? '已加入你的收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 评论 */
+  var commentInput = document.getElementById('commentInput');
+  var charCount = document.getElementById('charCount');
+  var postComment = document.getElementById('postComment');
+  var commentList = document.getElementById('commentList');
+  var commentTotal = document.getElementById('commentTotal');
+  var total = 3;
+
+  commentInput.addEventListener('input', function(){
+    charCount.textContent = commentInput.value.length;
+  });
+  postComment.addEventListener('click', function(){
+    var v = commentInput.value.trim();
+    if(!v){ showToast('请先写下你的观感再发布'); commentInput.focus(); return; }
+    var el = document.createElement('div');
+    el.className = 'comment';
+    el.innerHTML = '<div class="avatar" aria-hidden="true">我</div><div>' +
+      '<div class="who"><b>我</b><span>刚刚</span></div>' +
+      '<p></p>' +
+      '<div class="mini"><button type="button">回复</button><button type="button">点赞 0</button></div></div>';
+    el.querySelector('p').textContent = v;
+    commentList.prepend(el);
+    total++;
+    commentTotal.textContent = total;
+    commentInput.value = '';
+    charCount.textContent = '0';
+    showToast('讨论已发布，感谢分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制，可分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else { fallbackCopy(url, done); }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗通用 */
+  var modal = document.getElementById('modal');
+  var modalInner = document.getElementById('modalInner');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, desc, html){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    var extra = modalInner.querySelector('.extra-block');
+    if(extra) extra.remove();
+    if(html){
+      var d = document.createElement('div');
+      d.className = 'extra-block';
+      d.innerHTML = html;
+      modalDesc.after(d);
+    }
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享这份真人影像片单',
+      '把当前页面地址发给朋友，或保存成自己的观影备忘。分享不会收集任何个人信息。');
+  });
+
+  /* 举报 / 反馈 */
+  function reportDialog(){
+    openModal('内容反馈',
+      '如果发现片单信息有误或链接异常，请简单描述问题，我们会尽快核对。',
+      '<form id="reportForm" style="display:grid;gap:.7rem">' +
+        '<select id="reportType" aria-label="反馈类型"><option>信息有误</option><option>内容不适</option><option>重复条目</option><option>其他问题</option></select>' +
+        '<textarea id="reportText" rows="3" placeholder="补充说明（选填）" aria-label="补充说明"></textarea>' +
+        '<div class="modal-actions"><button type="submit" class="btn-sm">提交反馈</button></div>' +
+      '</form>');
+    var form = document.getElementById('reportForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast('反馈已提交，感谢你帮助改进片单');
+    });
+  }
+  document.getElementById('reportBtn').addEventListener('click', reportDialog);
+  document.getElementById('footReport').addEventListener('click', reportDialog);
+
+  /* 投稿 */
+  function submitDialog(){
+    openModal('作品投稿',
+      '欢迎提交真人影像作品。请填写基本信息，我们会在人工查看后回复是否纳入片单。',
+      '<form id="submitForm" style="display:grid;gap:.7rem">' +
+        '<input id="subTitle" placeholder="作品名称" aria-label="作品名称" required>' +
+        '<select id="subType" aria-label="作品题材"><option>纪实</option><option>剧情</option><option>现场</option><option>人物</option></select>' +
+        '<textarea id="subDesc" rows="3" placeholder="一句话介绍你的作品" aria-label="作品介绍" required></textarea>' +
+        '<div class="modal-actions"><button type="submit" class="btn-sm">提交作品</button></div>' +
+      '</form>');
+    var form = document.getElementById('submitForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast('作品信息已收到，我们将尽快人工查看');
+    });
+  }
+  document.getElementById('submitBtn').addEventListener('click', submitDialog);
+  document.getElementById('footSubmit').addEventListener('click', submitDialog);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 评论列表里的点赞按钮小交互 */
+  commentList.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if(!b) return;
+    if(b.textContent.indexOf('点赞') === 0){
+      var m = b.textContent.match(/(\d+)/);
+      var n = m ? parseInt(m[1],10) : 0;
+      if(b.dataset.on === '1'){ b.dataset.on = '0'; b.textContent = '点赞 ' + (n-1); }
+      else { b.dataset.on = '1'; b.textContent = '点赞 ' + (n+1); }
+    } else if(b.textContent === '回复'){
+      showToast('回复功能将于近期开放，可先发布新的讨论');
+    }
+  });
+
+})();
+</script>
+</body>
+  </html>
